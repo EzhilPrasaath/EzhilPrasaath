@@ -17,12 +17,12 @@
 ## 🧠 About Me
 
 ```python
-Ezhil Prasaath Senthilnathan = {
-    "currently": "B.Tech CSE @ VIT Andhra Pradesh (2022–2026)",
+Ezhil Prasaath Se = {
+    "currently": "M.Tech in Cybersecurity @ Amrita Vishwa Vidyapeetham (2026–2028)",
+    "past": "B.Tech CSE @ VIT Andhra Pradesh (2022–2026)",
     "focus":     ["Cybersecurity", "Cloud Infrastructure", "Data Engineering"],
-    "building":  "Security automation tools & ETL pipelines",
     "certified": ["Google Cybersecurity", "Oracle Java SE 17", "AWS Cloud", "Ethical Hacking"],
-    "ask_me_about": ["VAPT", "SQL Injection", "AWS", "Python automation", "Financial data pipelines"],
+    "ask_me_about": ["VAPT", "Automated-SSH Pipeline","SQL Injection", "AWS", "Python automation", "Financial data pipelines"],
     "beyond_code": ["Tennis 🎾", "Forex trading 📈", "Journaling ✍️"]
 }
 ```
